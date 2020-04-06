@@ -2,6 +2,6 @@
 
 Awesome Inventory expands the functionality of vanilla's inventory to a full blown loadout system.
 
-On the right, one may find information sections that are either for players or modders.
+On the right, one may find information sections that are either for [player](https://github.com/Mhburg/AwsomeInventory/wiki/Players) or [modder](https://github.com/Mhburg/AwsomeInventory/wiki/Modder).
 
 ![ScreenShot](https://steamuserimages-a.akamaihd.net/ugc/1003681785834874969/08B86E08442518FC6634E7CA37F5FCCE8F518330/)
