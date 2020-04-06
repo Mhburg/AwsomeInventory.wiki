@@ -1,6 +1,6 @@
 As long as the list order for the custom body part does not exceed 200, it should fit in the RPG-style gear tab.  
   
-The complete list of body part groups used in Awesome Inventory is as follows,  
+The complete list of body part groups used in Awesome Inventory is follows,  
 ```
         UpperHead = 200, FullHead = 199, Eyes = 198, Teeth = 197, Mouth = 196,
         Neck = 180,
