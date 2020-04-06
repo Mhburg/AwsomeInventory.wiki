@@ -14,7 +14,7 @@ And don't forget to add the `[StaticConstructorOnStartup]` attribute to the clas
     }
 ```
 
-A full example is as below,  
+A full example is below,  
 ```cs
     /// <summary>
     /// Color Coded Mood Bar theme for quality color.
