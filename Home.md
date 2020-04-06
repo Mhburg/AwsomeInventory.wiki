@@ -4,4 +4,4 @@ Awesome Inventory expands the functionality of vanilla's inventory to a full blo
 
 On the right, one may find information sections that are either for players or modders.
 
-![ScreenShot](https://steamcommunity.com/sharedfiles/filedetails/?id=2050238694)
+![ScreenShot](https://steamuserimages-a.akamaihd.net/ugc/1003681785834874969/08B86E08442518FC6634E7CA37F5FCCE8F518330/)
