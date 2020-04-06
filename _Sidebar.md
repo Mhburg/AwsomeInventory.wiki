@@ -2,3 +2,4 @@
   * [Player](https://github.com/Mhburg/AwsomeInventory/wiki/Compare-Items)
     * [Compare Items](https://github.com/Mhburg/AwsomeInventory/wiki/Compare-Items)
   * [Modder](https://github.com/Mhburg/AwsomeInventory/wiki/Modder)
+    * [Write Color Theme](https://github.com/Mhburg/AwsomeInventory/wiki/Write-Color-Theme-for-Quality)
