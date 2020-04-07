@@ -1,5 +1,5 @@
 Awesome Inventory replace the `ITab_Pawn_Gear` with its own gear tab class.  
-To make you custom race compatible, one can inherit from the BasePawn def and overwrite values that one sees fit.  
+To make custom race compatible, one can inherit from the BasePawn def and overwrite values that one sees fit.  
 
 For example,
 ```xml
