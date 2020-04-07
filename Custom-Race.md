@@ -7,7 +7,7 @@ For example,
 <Defs>
 	<ThingDef ParentName="BasePawn" Name="CustomRaceBase" Abstract="True">
 		<statBases>
-      <!-- Change Mass in BasePawn from 60 to 50 -->
+      <!-- Overwrites Mass in BasePawn from 60 to 50 -->
 			<Mass>50</Mass>
 		</statBases>
 	</ThingDef>
