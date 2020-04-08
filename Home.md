@@ -1,5 +1,5 @@
 <pre>Source code is only as good as the test. Software only sells as well as the documentation.  
-                                                                           -- Voice in my head
+                                                                         -- Voice in my head
 </pre>
 ### Welcome to the AwsomeInventory wiki!
 
