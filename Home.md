@@ -1,4 +1,4 @@
-<pre>Source code is only as good as the test. Software only sells as well as the documentation.</pre>
+<pre>Source code is only as good as the test. Software sells only as well as the presentation.</pre>
 ### Welcome to the AwsomeInventory wiki!
 
 Awesome Inventory expands the functionality of vanilla's inventory to a full blown loadout system.
