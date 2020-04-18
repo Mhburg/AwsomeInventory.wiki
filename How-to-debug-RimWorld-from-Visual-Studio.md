@@ -18,4 +18,7 @@ Environment: Visual Studio Community 2019+, Unity Tools for Visual Studio
 6. [Right click on the added RimWorld.exe and add environment variable](https://i.imgur.com/l2zruZD.png)  
 Variable=dnspy_unity_dbg2, Value=--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:56000,suspend=y,no-hide-debugger  
 7. Update the build information of your project and have it produce "Portable" debugging information. [Example](https://i.imgur.com/Jkvzkyk.png)  
-8. Now, start you project without debugging. The default hotkey is "Ctrl+F5". And nothing will happen until a unity debugger is attached. Press "Attach Unity Debugger", click "Input IP" on the pop up window and "OK". RimWorld now will spin up with a debugger attached. [Example](https://i.imgur.com/S4oTv6G.png)
+8. Almost there. Now, build the solution, start it without debugging. The default hotkey is "Ctrl+F5". And nothing will happen until a unity debugger is attached. Press "Attach Unity Debugger", click "Input IP" on the pop up window and "OK". RimWorld now will spin up with a debugger attached. [Example](https://i.imgur.com/S4oTv6G.png)
+
+### Tips
+* Don't forget to build your solution and copy the pdb files along with the dll files to mod folders.
