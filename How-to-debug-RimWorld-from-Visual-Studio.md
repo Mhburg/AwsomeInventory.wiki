@@ -3,7 +3,7 @@
 Environment: Visual Studio Community 2019+, Unity Tools for Visual Studio
 
 ### Steps
-1. [Install Visual Studio Community 2019 or better](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019) and choose workload for developing with Unity  
+1. [Install Visual Studio Community 2019 or better](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019) and choose workload for developing with Unity. If VS is already installed, please refer to [Visual Studio tool for Unity](https://docs.microsoft.com/en-us/visualstudio/cross-platform/visual-studio-tools-for-unity?view=vs-2019)
 2. Download [Unity-debugging-2019.x.zip](https://github.com/0xd4d/dnSpy/releases) from dnSpy. More information can be found on its wiki.  
 3. Backup RimWorld folder. More specifically, backup the dll below,
 ```
