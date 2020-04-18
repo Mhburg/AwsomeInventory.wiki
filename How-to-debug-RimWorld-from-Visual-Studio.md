@@ -22,3 +22,4 @@ Variable=dnspy_unity_dbg2, Value=--debugger-agent=transport=dt_socket,server=y,a
 
 ### Tips
 * Don't forget to build your solution and copy the pdb files along with the dll files to mod folders.
+* If the game is patched with a transpiler written with Harmony. There is a chance that transpiler could throw an exception given the replaced runtime might emit different IL code than the original one.
