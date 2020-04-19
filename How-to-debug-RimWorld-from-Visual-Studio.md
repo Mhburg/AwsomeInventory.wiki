@@ -23,4 +23,4 @@ Variable=dnspy_unity_dbg2, Value=--debugger-agent=transport=dt_socket,server=y,a
 ### Tips
 * Don't forget to build your solution and copy the pdb files along with the dll files to mod folders.
 * If the game is patched with a transpiler written with Harmony. There is a chance that transpiler could throw an exception given the replaced runtime might emit different IL code than the original one.  
-* At times, when a break point is set, it reads the code can't reach this location. Make sure symbols are loaded, check it in Debug->Window->Module. It could show the warning even though symbols are loaded. Don't worry, VS is not exactly working seamlessly with a Mono runtime in a out-of-process debug session. Just ignore the message and the code will hit the break point.
+* At times, when a break point is set, it reads the code can't reach this location. Make sure symbols are loaded, check it in Debug->Window->Module. It could show the warning even though symbols are loaded. Don't worry, VS is not exactly working seamlessly with an Mono runtime in a out-of-process debug session. Just ignore the message and the code will hit the break point.
