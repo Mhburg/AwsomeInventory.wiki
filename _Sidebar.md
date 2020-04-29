@@ -3,6 +3,7 @@
     * [Compare Items](https://github.com/Mhburg/AwsomeInventory/wiki/Compare-Items)
     * [How to use Costume](https://github.com/Mhburg/AwsomeInventory/wiki/How-to-use-costume)
     * [Explanations on the Loadout/Costume feature](https://github.com/Mhburg/AwsomeInventory/wiki/Explanations-on-Loadout-Costume-feature)
+    * [Hot swap costume](https://github.com/Mhburg/AwsomeInventory/wiki/Hot-Swap-Costume)
   * [Modder](https://github.com/Mhburg/AwsomeInventory/wiki/Modder)
     * [How to debug RimWorld From VS](https://github.com/Mhburg/AwsomeInventory/wiki/How-to-debug-RimWorld-from-Visual-Studio)
     * [Write Color Theme](https://github.com/Mhburg/AwsomeInventory/wiki/Write-Color-Theme-for-Quality)
