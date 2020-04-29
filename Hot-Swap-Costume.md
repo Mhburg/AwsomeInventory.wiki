@@ -1,1 +1,1 @@
-![](HotSwapCostume.gif)
+![gif](gif/HotSwapCostume.gif)
