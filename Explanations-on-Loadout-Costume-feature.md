@@ -8,13 +8,14 @@
 * Blacklist would not stop pawn from picking up things in it. **Do not use it to block things that are not desired. It won't work.** Blacklist only comes to effect when a pawn is looking for things to fill the wish list.
 
 ### What costume feature does and how it works:
-* Force pawn to wear exactly what are chosen in the costume.
+* Force pawn to wear apparels that are listed in costume.
+* Pawn won't take off apparels that are not listed in costume unless they are in conflict with those listed in costume.
 * Players can only choose from items in loadout for their costumes.
 * It follows restriction of its parent loadout.
 * Click letter "C" in the upper left corner of loadout window to configure costume.
 
 ### What costume doesn't do
-* It doesn't optimized apparels choice. Pawns can get hyperthermia or hypothermia.
+* It doesn't optimized apparel choices for body parts that are covered by apparels listed in costume.
 
 ***
 
