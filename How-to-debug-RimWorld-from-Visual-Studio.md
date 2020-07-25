@@ -4,14 +4,15 @@ Environment: Visual Studio Community 2019+, Unity Tools for Visual Studio
 
 ### Steps
 1. [Install Visual Studio Community 2019 or better](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019) and choose workload for developing with Unity. If VS is already installed, please refer to [Visual Studio tool for Unity](https://docs.microsoft.com/en-us/visualstudio/cross-platform/visual-studio-tools-for-unity?view=vs-2019)
-2. Download [Unity-debugging-2019.x.zip](https://github.com/0xd4d/dnSpy/releases) from dnSpy. More information can be found on its wiki.  
+2. ~~Download [Unity-debugging-2019.x.zip](https://github.com/0xd4d/dnSpy/releases) from dnSpy. More information can be found on its wiki.~~
+2. For the moment, you will have to follow this [tutorial](https://github.com/dnSpy/dnSpy-Unity-mono) to acquire a debug build dll for unity 
 3. Backup RimWorld folder. More specifically, backup the dll below,
 ```
  📁---Installation_path_of_RimWorld
  |    📁---RimWorld
  |         📁---MonoBleedingEdge
  |              📁---EmbedRuntime
- |                   ⚙️---mono-2.0-bdwgc.dll  
+ |                   ⚙️---mono-2.0-bdwgc.dll
 ```
 4. Unzip the file from dnSpy, copy the `mono-2.0-bdwgc.dll` in folder `unity-2019.1.8` or newer version and drop it in the directory in step 3 to replace the vanilla one.  
 5. [Add RimWorld.exe as an existing project to solution as such.](https://i.imgur.com/wqZmYnq.png)
